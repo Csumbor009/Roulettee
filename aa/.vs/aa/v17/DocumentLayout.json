@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bardi.zsombor\\OneDrive - BMSZC Bl\u00E1thy Ott\u00F3 Titusz Informatikai Technikum\\C sharp\\any\u00E1d\\Roulettee\\aa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D12199F1-D509-4E75-BBE4-FD3220A24ACF}|aa\\aa.csproj|c:\\users\\bardi.zsombor\\onedrive - bmszc bl\u00E1thy ott\u00F3 titusz informatikai technikum\\c sharp\\any\u00E1d\\roulettee\\aa\\aa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D12199F1-D509-4E75-BBE4-FD3220A24ACF}|aa\\aa.csproj|solutionrelative:aa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bardi.zsombor\\OneDrive - BMSZC Bl\u00E1thy Ott\u00F3 Titusz Informatikai Technikum\\C sharp\\any\u00E1d\\Roulettee\\aa\\aa\\Program.cs",
+              "RelativeDocumentMoniker": "aa\\Program.cs",
+              "ToolTip": "C:\\Users\\bardi.zsombor\\OneDrive - BMSZC Bl\u00E1thy Ott\u00F3 Titusz Informatikai Technikum\\C sharp\\any\u00E1d\\Roulettee\\aa\\aa\\Program.cs",
+              "RelativeToolTip": "aa\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T10:18:57.295Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
